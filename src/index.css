@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Poppins:wght@300;400;500;600&display=swap');
+
+:root {
+  /* Fonts */
+  --font-main: 'Poppins', sans-serif;
+  --font-secondary: 'Inter', sans-serif;
+
+  /* Premium Palette */
+  --bg-body: #F0EEE6;
+  /* Warm, rich ivory/beige for the outer area */
+  --bg-card: #FFFFFF;
+  /* Pure white for the content area */
+
+  /* Text Colors */
+  --text-primary: #1A1A1A;
+  /* Sharp elegant black */
+  --text-secondary: #595959;
+  /* Neutral grey */
+  --text-muted: #8C8C8C;
+  /* Lighter grey for less important text */
+
+  /* Accents */
+  --accent-gold: #C6A87C;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body,
+html,
+#root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+  /* Prevent body scroll, handle in card */
+  background-color: var(--bg-body);
+  font-family: var(--font-main);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}

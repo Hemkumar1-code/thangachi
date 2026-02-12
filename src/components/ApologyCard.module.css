@@ -1,0 +1,183 @@
+/* Full Screen Wrapper handling background color transitions */
+.fullScreenWrapper {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    /* Centers the card */
+    justify-content: center;
+    align-items: center;
+    transition: background-color 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+    background-color: transparent;
+    /* Default falls through to body or set explicitly */
+    overflow: hidden;
+    /* Prevent outer scroll */
+}
+
+/* Main Card - The Content Area */
+.card {
+    width: 100%;
+    max-width: 580px;
+    /* Optimal reading width */
+    height: 100vh;
+    /* Full viewport height as requested */
+    background: var(--bg-card, #FFFFFF);
+
+    /* Layout */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 4rem 3rem;
+
+    /* Scroll Behavior */
+    overflow-y: auto;
+    overflow-x: hidden;
+
+    /* Premium Styling */
+    box-shadow: 0 0 60px rgba(0, 0, 0, 0.1);
+    position: relative;
+    z-index: 10;
+}
+
+/* Custom Scrollbar */
+.card::-webkit-scrollbar {
+    width: 6px;
+}
+
+.card::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.card::-webkit-scrollbar-thumb {
+    background: rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+}
+
+.card::-webkit-scrollbar-thumb:hover {
+    background: rgba(0, 0, 0, 0.2);
+}
+
+/* Panda Illustration */
+.pandaWrapper {
+    margin-top: 2rem;
+    margin-bottom: 2.5rem;
+    position: relative;
+    display: inline-block;
+}
+
+.pandaEmoji {
+    font-size: 5.5rem;
+    display: block;
+    filter: drop-shadow(0 15px 25px rgba(0, 0, 0, 0.1));
+    animation: float 5s ease-in-out infinite;
+    cursor: default;
+    user-select: none;
+}
+
+@keyframes float {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+/* Typography */
+.title {
+    font-family: 'Poppins', sans-serif;
+    font-size: 2.25rem;
+    font-weight: 600;
+    color: #111;
+    margin-bottom: 1rem;
+    letter-spacing: -0.5px;
+}
+
+.message {
+    font-family: 'Inter', sans-serif;
+    font-size: 1.1rem;
+    color: #444;
+    line-height: 1.8;
+    margin-bottom: 3.5rem;
+    text-align: center;
+    max-width: 480px;
+}
+
+.message p {
+    margin-bottom: 1.5rem;
+}
+
+/* Button Group */
+.buttonGroup {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    width: 100%;
+    margin-top: auto;
+    margin-bottom: 3rem;
+    position: relative;
+    min-height: 80px;
+}
+
+.btn {
+    padding: 14px 42px;
+    border-radius: 100px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 1rem;
+    font-weight: 500;
+    cursor: pointer;
+    border: none;
+    outline: none;
+    transition: all 0.3s cubic-bezier(0.2, 0.8, 0.2, 1);
+    white-space: nowrap;
+}
+
+/* YES Button - Green */
+.btnYes {
+    background-color: #22c55e;
+    /* Green-500 equivalent */
+    color: #FFFFFF;
+    box-shadow: 0 4px 15px rgba(34, 197, 94, 0.25);
+}
+
+.btnYes:hover {
+    transform: translateY(-2px);
+    background-color: #16a34a;
+    /* Green-600 */
+    box-shadow: 0 8px 25px rgba(34, 197, 94, 0.35);
+}
+
+/* NO Button - Red */
+.btnNo {
+    background-color: #ef4444;
+    /* Red-500 equivalent */
+    color: #FFFFFF;
+    box-shadow: 0 4px 15px rgba(239, 68, 68, 0.25);
+}
+
+.btnNo:hover {
+    background-color: #dc2626;
+    /* Red-600 */
+    box-shadow: 0 8px 25px rgba(239, 68, 68, 0.35);
+}
+
+/* Success State Styles */
+.successTitle {
+    font-family: 'Poppins', sans-serif;
+    font-size: 2.5rem;
+    font-weight: 600;
+    color: #111;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+}
+
+.successMessage {
+    font-size: 1.25rem;
+    color: #555;
+    font-family: 'Inter', sans-serif;
+    font-weight: 400;
+}
